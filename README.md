@@ -67,6 +67,6 @@ No VS Code, abra a pasta com um compilador C++ configurado; a extensão CMake To
 
 As verificações incluem banco sem duplicatas, possibilidade de formar cada palavra, acertos repetidos, entradas inválidas/longas, limite de erros, vitória, Enter e comando sair. O workflow do GitHub compila os dois executáveis e executa os testes e uma saída de terminal.
 
-Nesta máquina não foi encontrado um compilador C++ disponível no PATH; a consistência das letras foi conferida separadamente. A aprovação da compilação deve ser confirmada no workflow antes de declarar esta revisão validada.
+A compilação C++17, os testes das regras e a saída por Enter foram aprovados no [workflow do GitHub](https://github.com/kahfontess/sopa-de-letrinhas/actions/runs/46573551157). Nesta máquina não foi encontrado um compilador C++ disponível no PATH; a validação compilada foi executada no ambiente Linux do GitHub. A consistência das letras também foi conferida separadamente.
 
 Não há interface web, persistência, multiplayer, ranking ou busca em dicionário externo. O código em legacy exige o ambiente antigo e é preservado apenas como documentação histórica.
